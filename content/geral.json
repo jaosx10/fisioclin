@@ -1,4 +1,8 @@
 {
+  "aviso": {
+    "ativo": true,
+    "texto": "PROMOÇÃO DE NATAL 25%"
+  },
   "titulo": "Tratamentos estéticos personalizados",
   "subtitulo": "Há mais de 15 anos unindo fisioterapia, estética e serviços de saúde. Na Fisioclin, todo tratamento começa com uma avaliação feita pela própria doutora, para que você tenha resultado com segurança.",
   "nome_doutora": "Dra. Edinarda Alves Gomes",
@@ -12,9 +16,5 @@
     "cidade": "Itacoatiara",
     "estado": "AM",
     "cep": "69100-000"
-  },
-  "aviso": {
-    "ativo": false,
-    "texto": ""
   }
 }
