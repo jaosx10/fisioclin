@@ -1,0 +1,20 @@
+{
+  "titulo": "Tratamentos estéticos personalizados",
+  "subtitulo": "Há mais de 15 anos unindo fisioterapia, estética e serviços de saúde. Na Fisioclin, todo tratamento começa com uma avaliação feita pela própria doutora, para que você tenha resultado com segurança.",
+  "nome_doutora": "Dra. Edinarda Alves Gomes",
+  "telefone_exibicao": "(92) 3521-2988",
+  "telefone": "+559235212988",
+  "whatsapp": "559235212988",
+  "instagram": "fisioclinam",
+  "endereco": {
+    "rua": "Rua Eduardo Ribeiro, 2916",
+    "bairro": "Jauary",
+    "cidade": "Itacoatiara",
+    "estado": "AM",
+    "cep": "69100-000"
+  },
+  "aviso": {
+    "ativo": false,
+    "texto": ""
+  }
+}

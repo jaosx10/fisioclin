@@ -1,0 +1,131 @@
+# Painel de edição da Fisioclin (Decap CMS + Netlify Identity)
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Painel: atualiza {{slug}}"
+
+locale: pt
+site_url: https://fisioclin.netlify.app
+display_url: https://fisioclin.netlify.app
+logo_url: /img/logo.webp
+
+media_folder: public/img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: conteudo
+    label: Conteúdo do site
+    editor: { preview: false }
+    files:
+      # ---------------- HORÁRIOS ----------------
+      - name: horarios
+        label: "Horários e feriados"
+        file: content/horarios.json
+        fields:
+          - { name: segunda, label: "Segunda", widget: string, required: false, hint: "Ex.: 08:00-11:00, 14:00-19:00. Deixe vazio se fechado." }
+          - { name: terca, label: "Terça", widget: string, required: false }
+          - { name: quarta, label: "Quarta", widget: string, required: false }
+          - { name: quinta, label: "Quinta", widget: string, required: false }
+          - { name: sexta, label: "Sexta", widget: string, required: false }
+          - { name: sabado, label: "Sábado", widget: string, required: false }
+          - { name: domingo, label: "Domingo", widget: string, required: false }
+          - name: feriados
+            label: "Feriados e datas especiais"
+            label_singular: "feriado"
+            widget: list
+            summary: "{{fields.data}} · {{fields.nome}}"
+            hint: "Aparecem no site e mudam o aviso de aberto/fechado no dia. Nos 7 dias antes, aparece uma faixa no topo do site."
+            fields:
+              - { name: data, label: "Data", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
+              - { name: nome, label: "Nome", widget: string, hint: "Ex.: Natal, Carnaval, Aniversário de Itacoatiara" }
+              - { name: fechado, label: "Clínica fechada o dia todo?", widget: boolean, default: true }
+              - { name: horario, label: "Horário especial (se não estiver fechada)", widget: string, required: false, hint: "Ex.: 08:00-11:00" }
+
+      # ---------------- GERAL ----------------
+      - name: geral
+        label: "Informações gerais"
+        file: content/geral.json
+        fields:
+          - name: aviso
+            label: "Aviso no topo do site"
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ativo, label: "Mostrar aviso", widget: boolean, default: false }
+              - { name: texto, label: "Texto do aviso", widget: string, required: false, hint: "Ex.: Promoção de dezembro: limpeza de pele com 20% de desconto." }
+          - { name: titulo, label: "Título principal", widget: string }
+          - { name: subtitulo, label: "Texto abaixo do título", widget: text }
+          - { name: nome_doutora, label: "Nome da doutora", widget: string }
+          - { name: telefone_exibicao, label: "Telefone (como aparece no site)", widget: string }
+          - { name: telefone, label: "Telefone para ligação (com +55 e DDD)", widget: string }
+          - { name: whatsapp, label: "WhatsApp (55 + DDD + número, só números)", widget: string, hint: "Ex.: 5592991234567" }
+          - { name: instagram, label: "Instagram (sem @)", widget: string }
+          - name: endereco
+            label: "Endereço"
+            widget: object
+            fields:
+              - { name: rua, label: "Rua e número", widget: string }
+              - { name: bairro, label: "Bairro", widget: string }
+              - { name: cidade, label: "Cidade", widget: string }
+              - { name: estado, label: "Estado", widget: string }
+              - { name: cep, label: "CEP", widget: string }
+
+      # ---------------- TRATAMENTOS ----------------
+      - name: tratamentos
+        label: "Tratamentos"
+        file: content/tratamentos.json
+        fields:
+          - name: categorias
+            label: "Categorias"
+            label_singular: "categoria"
+            widget: list
+            summary: "{{fields.nome}}"
+            fields:
+              - { name: nome, label: "Nome da categoria", widget: string }
+              - name: servicos
+                label: "Tratamentos desta categoria"
+                label_singular: "tratamento"
+                widget: list
+                summary: "{{fields.nome}}"
+                fields:
+                  - { name: nome, label: "Nome", widget: string }
+                  - { name: resumo, label: "Resumo (uma frase)", widget: text }
+                  - name: beneficios
+                    label: "Benefícios"
+                    label_singular: "benefício"
+                    widget: list
+                    field: { name: item, label: "Benefício", widget: string }
+                  - { name: indicado, label: "Indicado para", widget: text }
+
+      # ---------------- RESULTADOS ----------------
+      - name: resultados
+        label: "Antes e depois"
+        file: content/resultados.json
+        fields:
+          - name: casos
+            label: "Casos"
+            label_singular: "caso"
+            widget: list
+            summary: "{{fields.titulo}} ({{fields.tratamento}})"
+            hint: "Use fotos do mesmo enquadramento. O primeiro caso da lista é o que aparece primeiro."
+            fields:
+              - { name: titulo, label: "Título", widget: string, hint: "Ex.: Abdômen" }
+              - { name: tratamento, label: "Tratamento", widget: string, hint: "Ex.: Carboxiterapia" }
+              - { name: antes, label: "Foto ANTES", widget: image, choose_url: false }
+              - { name: depois, label: "Foto DEPOIS", widget: image, choose_url: false }
+              - { name: descricao, label: "Descrição curta da foto (acessibilidade)", widget: string, required: false }
+
+      # ---------------- FAQ ----------------
+      - name: faq
+        label: "Dúvidas frequentes"
+        file: content/faq.json
+        fields:
+          - name: perguntas
+            label: "Perguntas"
+            label_singular: "pergunta"
+            widget: list
+            summary: "{{fields.pergunta}}"
+            fields:
+              - { name: pergunta, label: "Pergunta", widget: string }
+              - { name: resposta, label: "Resposta", widget: text }

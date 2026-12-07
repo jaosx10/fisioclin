@@ -1,0 +1,255 @@
+{
+  "categorias": [
+    {
+      "nome": "Harmonização facial",
+      "servicos": [
+        {
+          "nome": "Toxina botulínica",
+          "resumo": "Aplicação que suaviza as rugas de expressão da testa, entre as sobrancelhas e ao redor dos olhos.",
+          "beneficios": [
+            "Suaviza rugas de expressão",
+            "Previne que novas marcas se aprofundem",
+            "Aspecto descansado e natural",
+            "Procedimento rápido, sem afastamento da rotina"
+          ],
+          "indicado": "Quem quer suavizar rugas de expressão sem perder a naturalidade."
+        },
+        {
+          "nome": "Preenchimento de bigode chinês",
+          "resumo": "Preenchimento com ácido hialurônico que suaviza os sulcos entre o nariz e a boca.",
+          "beneficios": [
+            "Suaviza o sulco nasogeniano",
+            "Rosto com aparência mais jovem",
+            "Resultado imediato e natural"
+          ],
+          "indicado": "Quem se incomoda com o vinco ao lado da boca."
+        },
+        {
+          "nome": "Preenchimento de mento",
+          "resumo": "Preenchimento do queixo para dar projeção e definição ao perfil.",
+          "beneficios": [
+            "Queixo mais projetado e definido",
+            "Perfil mais harmônico",
+            "Melhora o contorno da mandíbula"
+          ],
+          "indicado": "Quem sente o queixo pouco projetado ou o rosto desproporcional."
+        },
+        {
+          "nome": "Skinbooster",
+          "resumo": "Hidratação injetável profunda com ácido hialurônico.",
+          "beneficios": [
+            "Pele hidratada de dentro para fora",
+            "Mais viço e luminosidade",
+            "Melhora linhas finas e textura"
+          ],
+          "indicado": "Peles desidratadas, opacas ou com linhas finas."
+        }
+      ]
+    },
+    {
+      "nome": "Pele e rosto",
+      "servicos": [
+        {
+          "nome": "Limpeza de pele",
+          "resumo": "Higienização profunda com extração de cravos e impurezas.",
+          "beneficios": [
+            "Poros desobstruídos e pele mais respirável",
+            "Menos cravos e espinhas",
+            "Melhor absorção dos seus dermocosméticos"
+          ],
+          "indicado": "Todos os tipos de pele, como cuidado de rotina."
+        },
+        {
+          "nome": "Microagulhamento",
+          "resumo": "Microperfurações controladas que estimulam a produção natural de colágeno.",
+          "beneficios": [
+            "Melhora marcas de acne e cicatrizes",
+            "Ameniza linhas finas e poros dilatados",
+            "Potencializa a ação dos ativos aplicados"
+          ],
+          "indicado": "Quem tem marcas de acne, poros dilatados ou textura irregular."
+        },
+        {
+          "nome": "Remoção de sinais",
+          "resumo": "Retirada de sinais e pintas com técnica precisa, sempre após avaliação.",
+          "beneficios": [
+            "Procedimento rápido e localizado",
+            "Avaliação prévia de cada sinal",
+            "Orientação completa para a cicatrização"
+          ],
+          "indicado": "Quem tem sinais que incomodam pela estética ou pelo atrito."
+        },
+        {
+          "nome": "Micro vasos",
+          "resumo": "Tratamento dos pequenos vasos aparentes nas pernas e no rosto.",
+          "beneficios": [
+            "Pernas com aparência mais uniforme",
+            "Mais segurança para usar shorts e saias",
+            "Tratamento direcionado a cada vaso"
+          ],
+          "indicado": "Quem tem vasinhos visíveis que incomodam."
+        }
+      ]
+    },
+    {
+      "nome": "Laser",
+      "servicos": [
+        {
+          "nome": "Depilação a laser",
+          "resumo": "Redução progressiva dos pelos com tecnologia a laser, sessão após sessão.",
+          "beneficios": [
+            "Pele lisa por muito mais tempo, sem lâmina nem cera",
+            "Menos pelos encravados e foliculite",
+            "Sessões rápidas, inclusive em áreas grandes"
+          ],
+          "indicado": "Quem quer se livrar da rotina de depilação e da irritação na pele."
+        },
+        {
+          "nome": "Clareamento com laser",
+          "resumo": "Uniformiza o tom da pele em manchas e áreas escurecidas.",
+          "beneficios": [
+            "Tom de pele mais uniforme",
+            "Atua em axilas, virilha, rosto e outras áreas escurecidas",
+            "Protocolo ajustado ao seu tipo de pele"
+          ],
+          "indicado": "Quem tem manchas ou regiões escurecidas que incomodam."
+        },
+        {
+          "nome": "Peeling de carbono",
+          "resumo": "Laser sobre uma fina camada de carbono que renova a superfície da pele.",
+          "beneficios": [
+            "Controle da oleosidade",
+            "Poros com aparência menor",
+            "Viço e luminosidade logo após a sessão"
+          ],
+          "indicado": "Peles oleosas, com poros dilatados ou sem brilho."
+        },
+        {
+          "nome": "Despigmentação de sobrancelha e tatuagem",
+          "resumo": "Remoção gradual de micropigmentação e tatuagens que você não quer mais.",
+          "beneficios": [
+            "Clareia o pigmento de forma progressiva",
+            "Corrige sobrancelhas com cor ou formato indesejado",
+            "Prepara a área para uma nova micropigmentação"
+          ],
+          "indicado": "Quem se arrependeu de uma tatuagem ou de uma micropigmentação."
+        }
+      ]
+    },
+    {
+      "nome": "Corpo",
+      "servicos": [
+        {
+          "nome": "Harmonização glútea",
+          "resumo": "Procedimentos que trabalham volume, contorno e firmeza dos glúteos, sem cirurgia.",
+          "beneficios": [
+            "Mais volume e projeção",
+            "Contorno mais arredondado",
+            "Melhora da firmeza e do aspecto da pele"
+          ],
+          "indicado": "Quem quer glúteos mais firmes e definidos sem passar por cirurgia."
+        },
+        {
+          "nome": "Enzimas para massa muscular",
+          "resumo": "Aplicação de enzimas que complementam seus treinos na definição do corpo.",
+          "beneficios": [
+            "Auxilia na definição e no tônus muscular",
+            "Potencializa os resultados da atividade física",
+            "Plano montado conforme o seu objetivo"
+          ],
+          "indicado": "Quem treina e quer acelerar a definição."
+        },
+        {
+          "nome": "Carboxiterapia",
+          "resumo": "Aplicação de gás carbônico medicinal que melhora a circulação e a oxigenação da pele.",
+          "beneficios": [
+            "Auxilia na redução de gordura localizada",
+            "Melhora celulite, estrias e flacidez",
+            "Também indicada para olheiras"
+          ],
+          "indicado": "Quem quer tratar celulite, estrias ou gordura localizada."
+        },
+        {
+          "nome": "Drenagem linfática",
+          "resumo": "Massagem com movimentos suaves que estimula a circulação linfática.",
+          "beneficios": [
+            "Reduz inchaço e retenção de líquidos",
+            "Sensação imediata de leveza",
+            "Melhora a circulação"
+          ],
+          "indicado": "Quem sente pernas pesadas ou incha com facilidade."
+        },
+        {
+          "nome": "Pós-operatório de cirurgia plástica",
+          "resumo": "Acompanhamento fisioterapêutico após lipoaspiração, abdominoplastia, prótese e outras cirurgias.",
+          "beneficios": [
+            "Reduz inchaço e hematomas",
+            "Previne e trata fibroses",
+            "Recuperação mais confortável e acompanhada"
+          ],
+          "indicado": "Quem fez ou vai fazer uma cirurgia plástica."
+        },
+        {
+          "nome": "Ozonioterapia",
+          "resumo": "Uso terapêutico do ozônio com ação anti-inflamatória e oxigenante.",
+          "beneficios": [
+            "Auxilia no alívio de dores e inflamações",
+            "Melhora a oxigenação dos tecidos",
+            "Aplicações estéticas e terapêuticas"
+          ],
+          "indicado": "Quem busca um complemento para dores, estética corporal ou cicatrização."
+        }
+      ]
+    },
+    {
+      "nome": "Massagem e fisioterapia",
+      "servicos": [
+        {
+          "nome": "Massagem relaxante",
+          "resumo": "Massagem com manobras suaves para desacelerar corpo e mente.",
+          "beneficios": [
+            "Alivia tensões e estresse",
+            "Ajuda a dormir melhor",
+            "Sensação de bem-estar que dura o dia todo"
+          ],
+          "indicado": "Quem precisa de uma pausa e de alívio para a tensão do dia a dia."
+        },
+        {
+          "nome": "Liberação miofascial",
+          "resumo": "Técnica manual que solta pontos de tensão nos músculos e na fáscia.",
+          "beneficios": [
+            "Alívio de dores musculares e contraturas",
+            "Mais mobilidade e flexibilidade",
+            "Recuperação mais rápida após o treino"
+          ],
+          "indicado": "Quem sente dores, rigidez ou treina com frequência."
+        },
+        {
+          "nome": "Fisioterapia",
+          "resumo": "Avaliação e tratamento de dores, postura e recuperação de lesões.",
+          "beneficios": [
+            "Alívio de dores na coluna e articulações",
+            "Correção postural orientada",
+            "Recuperação acompanhada de perto"
+          ],
+          "indicado": "Quem convive com dor ou está se recuperando de uma lesão."
+        }
+      ]
+    },
+    {
+      "nome": "Capilar",
+      "servicos": [
+        {
+          "nome": "Enzima capilar",
+          "resumo": "Aplicação de ativos diretamente no couro cabeludo.",
+          "beneficios": [
+            "Auxilia no controle da queda",
+            "Estimula o crescimento de fios mais fortes",
+            "Ajuda em falhas e afinamento"
+          ],
+          "indicado": "Quem percebe queda acentuada ou fios mais finos."
+        }
+      ]
+    }
+  ]
+}

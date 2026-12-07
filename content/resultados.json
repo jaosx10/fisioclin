@@ -1,0 +1,46 @@
+{
+  "casos": [
+    {
+      "titulo": "Glúteos",
+      "tratamento": "Harmonização glútea",
+      "antes": "/img/resultados/gluteos-antes.webp",
+      "depois": "/img/resultados/gluteos-depois.webp",
+      "descricao": "glúteos vistos de costas"
+    },
+    {
+      "titulo": "Abdômen",
+      "tratamento": "Tratamento corporal",
+      "antes": "/img/resultados/abdomen-antes.webp",
+      "depois": "/img/resultados/abdomen-depois.webp",
+      "descricao": "abdômen visto de lado"
+    },
+    {
+      "titulo": "Abdômen masculino",
+      "tratamento": "Tratamento corporal",
+      "antes": "/img/resultados/abdomen-masculino-antes.webp",
+      "depois": "/img/resultados/abdomen-masculino-depois.webp",
+      "descricao": "abdômen masculino visto de perfil"
+    },
+    {
+      "titulo": "Tratamento facial",
+      "tratamento": "Estética facial",
+      "antes": "/img/resultados/facial-antes.webp",
+      "depois": "/img/resultados/facial-depois.webp",
+      "descricao": "rosto com linhas de expressão"
+    },
+    {
+      "titulo": "Sinal no rosto",
+      "tratamento": "Remoção de sinais",
+      "antes": "/img/resultados/sinal1-antes.webp",
+      "depois": "/img/resultados/sinal1-depois.webp",
+      "descricao": "sinal elevado na lateral do rosto"
+    },
+    {
+      "titulo": "Sinal próximo aos olhos",
+      "tratamento": "Remoção de sinais",
+      "antes": "/img/resultados/sinal2-antes.webp",
+      "depois": "/img/resultados/sinal2-depois.webp",
+      "descricao": "sinal na região da pálpebra"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "perguntas": [
+    {
+      "pergunta": "Preciso passar por uma avaliação antes do tratamento?",
+      "resposta": "Sim. Toda pessoa passa por uma avaliação para que a doutora entenda seu objetivo, confira se o procedimento é indicado para você e monte o protocolo certo."
+    },
+    {
+      "pergunta": "Como faço para agendar?",
+      "resposta": "Monte sua mensagem no botão de WhatsApp do site e envie para a recepção, ou ligue para (92) 3521-2988 durante o horário de atendimento."
+    },
+    {
+      "pergunta": "Quantas sessões vou precisar?",
+      "resposta": "Depende do tratamento, da área e da resposta da sua pele ou do seu corpo. Na avaliação você sai sabendo o número estimado de sessões."
+    },
+    {
+      "pergunta": "Os procedimentos a laser doem?",
+      "resposta": "A maioria das pessoas descreve uma sensação leve de calor ou de pequenos estalos. Os parâmetros do aparelho são ajustados ao seu conforto e ao seu tipo de pele."
+    },
+    {
+      "pergunta": "A clínica abre em feriados?",
+      "resposta": "Depende do feriado. Os horários especiais ficam publicados aqui no site, na seção Como chegar."
+    },
+    {
+      "pergunta": "Os resultados são iguais para todo mundo?",
+      "resposta": "Não. Cada organismo responde de um jeito. As fotos de antes e depois mostram casos reais da clínica, e na avaliação a doutora explica o que é realista esperar no seu caso."
+    }
+  ]
+}
